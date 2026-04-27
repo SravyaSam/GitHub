@@ -21,7 +21,7 @@
   </dependencies>
     <profiles>
 	  <profile>
-		  <id> SS </id>
+		  <id> RS </id>
 		  <build>
 			  <plugins>
     
@@ -31,7 +31,7 @@
         <version>3.5.5</version>
         <configuration>
           <suiteXmlFiles>
-            <suiteXmlFile>testng.xml</suiteXmlFile>
+            <suiteXmlFile>regressionsuit.xml</suiteXmlFile>
           </suiteXmlFiles>
         </configuration>
       </plugin>
